@@ -1,0 +1,1 @@
+[Java 8 Parallel Stream with ThreadPool](https://dev.to/igalhaddad/java-8-parallel-stream-with-threadpool-32kd)
